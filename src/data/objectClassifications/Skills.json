@@ -218,6 +218,21 @@
             "title": "GeoJSON",
             "type": "tool",
             "image": "https://img.icons8.com/color/96/map-marker.png"
+        },
+        {
+            "title": "Bun",
+            "type": "tool",
+            "image": "https://cdn.svgporn.com/logos/bun.svg"
+        },
+        {
+            "title": "ArcGIS",
+            "type": "frwork",
+            "image": "https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/arcgis.svg"
+        },
+        {
+            "title": "Tailwind CSS",
+            "type": "frwork",
+            "image": "https://cdn.svgporn.com/logos/tailwindcss-icon.svg"
         }
     ]
 

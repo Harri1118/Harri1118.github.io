@@ -89,6 +89,16 @@
             "skills": ["TypeScript", "PostgreSQL", "Rest API"]
         },
         {
+            "projectTitle": "The DiGiornos",
+            "shortDescription": "Real-time mob-themed NYC property game",
+            "description": "Developing a real-time, mob-themed property game played on a live map of New York City. Players buy, sell, invest in, burn and auction real NYC parcels against the clock, earning income and paying hourly tax and upkeep on what they own, while forming crews, trading properties and scheming against opponents. AI agents play characters from The Sopranos through an MCP server with the same powers as a human player. Built the backend in Rust with Axum and WebSockets on PostgreSQL, the frontend in React and TypeScript on Bun with the ArcGIS maps SDK, and a Solana program with Anchor. Deployed on Railway with Docker. Play it live at https://frontend-production-805b5c48.up.railway.app/",
+            "image": "https://raw.githubusercontent.com/Harri1118/Harri1118.github.io/refs/heads/master/src/assets/images/DiGiornos.png",
+            "date": "11/26 - Present",
+            "link": "https://github.com/Harri1118/The-Digiornos",
+            "youtubeLink": "",
+            "skills": ["Rust", "TypeScript", "ReactJS", "Bun", "ArcGIS", "Tailwind CSS", "PostgreSQL", "Docker", "Solana", "Python", "Github"]
+        },
+        {
             "projectTitle": "Reticulum Vpn",
             "shortDescription": "Coming soon...",
             "description": "",
