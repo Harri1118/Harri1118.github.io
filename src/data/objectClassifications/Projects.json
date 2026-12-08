@@ -99,6 +99,16 @@
             "skills": ["Rust", "TypeScript", "ReactJS", "Bun", "ArcGIS", "Tailwind CSS", "PostgreSQL", "Docker", "Solana", "Python", "Github"]
         },
         {
+            "projectTitle": "Regio Vinco",
+            "shortDescription": "Geography game mobile app & WolfieMaps map engine",
+            "description": "Contributor to Regio Vinco, a geography game where players travel the world by conquering maps of its regions. Developing the Regio Vinco mobile app in React Native with Expo and Expo Router, rebuilding the web game's postcard-style menu natively with custom fonts, artwork and stamp buttons for iOS and Android. Working on WolfieMaps, the collaborative map-editing engine used to build the game's maps (React, Leaflet, Node.js, Express, MongoDB, with real-time sync through Yjs and Socket.io): made exported maps game-ready with per-layer GeoJSON export, numeric coordinates and a layer editor UI; compute each subregion's bounds at export time; render subregions in per-layer Leaflet feature groups with correct z-order and visibility syncing across clients; and built media asset support with uploads stored in MongoDB, ffmpeg audio normalization and trimming, and sandboxed serving to prevent stored XSS. Also wrote a verified backup and restore procedure for the MongoDB Atlas database.",
+            "image": "https://raw.githubusercontent.com/Harri1118/Harri1118.github.io/refs/heads/master/src/assets/images/RegioVinco.jpg",
+            "date": "09/26 - Present",
+            "link": "https://regiovinco.herokuapp.com/",
+            "youtubeLink": "",
+            "skills": ["React Native", "Expo", "TypeScript", "ReactJS", "Javascript", "Leaflet API", "GeoJSON", "NodeJS", "MongoDB", "Github"]
+        },
+        {
             "projectTitle": "Reticulum Vpn",
             "shortDescription": "Coming soon...",
             "description": "",

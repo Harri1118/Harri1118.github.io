@@ -233,6 +233,16 @@
             "title": "Tailwind CSS",
             "type": "frwork",
             "image": "https://cdn.svgporn.com/logos/tailwindcss-icon.svg"
+        },
+        {
+            "title": "React Native",
+            "type": "frwork",
+            "image": "https://cdn.svgporn.com/logos/react.svg"
+        },
+        {
+            "title": "Expo",
+            "type": "frwork",
+            "image": "https://cdn.svgporn.com/logos/expo-icon.svg"
         }
     ]
 
